@@ -4,3 +4,8 @@ dist
 *.tsbuildinfo
 
 .vercel
+
+# Exportações e planilhas operacionais contêm dados de clientes: nunca versionar
+/*.xlsx
+/*.xls
+/*.csv
